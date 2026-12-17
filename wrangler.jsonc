@@ -1,9 +1,16 @@
 {
-  "name": "elohim-bible-v7",
+  "name": "elohim-bible-v8",
   "main": "worker.mjs",
-  "compatibility_date": "2026-12-01",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "keep_vars": true,
   "ai": {
     "binding": "AI"
   },
-  "workers_dev": true
+  "kv_namespaces": [
+    {
+      "binding": "BIBLE_KV",
+      "id": "d65a9a28eb134b338b7514352a5841ca"
+    }
+  ]
 }
